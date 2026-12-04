@@ -1,0 +1,74 @@
+.root {
+    -fx-background-color: #f4f7f6;
+    -fx-font-family: "Segoe UI", Helvetica, Arial, sans-serif;
+}
+
+/* titles and headers */
+.label {
+    -fx-text-fill: #2c3e50;
+    -fx-font-size: 14px;
+}
+
+/* primary buttons */
+.button {
+    -fx-background-color: #27ae60;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+    -fx-padding: 8px 16px;
+    -fx-background-radius: 6px;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #219653;
+}
+
+.button:pressed {
+    -fx-background-color: #1e8449;
+}
+
+/* secondary buttons */
+.button.secondary, .button-blue {
+    -fx-background-color: #2980b9;
+}
+
+.button.secondary:hover, .button-blue:hover {
+    -fx-background-color: #2471a3;
+}
+
+/* text fields and passwords */
+.text-field, .password-field, .combo-box, .text-area {
+    -fx-background-color: white;
+    -fx-background-radius: 5px;
+    -fx-border-color: #bdc3c7;
+    -fx-border-radius: 5px;
+    -fx-border-width: 1px;
+    -fx-padding: 6px;
+    -fx-font-size: 13px;
+}
+
+.text-field:focused, .password-field:focused, .combo-box:focused, .text-area:focused {
+    -fx-border-color: #3498db;
+    -fx-border-width: 2px;
+}
+
+/* listview styles */
+.list-view {
+    -fx-background-color: white;
+    -fx-border-color: #bdc3c7;
+    -fx-border-radius: 6px;
+    -fx-background-radius: 6px;
+}
+
+.list-cell {
+    -fx-padding: 8px;
+    -fx-font-size: 13px;
+    -fx-text-fill: #34495e;
+}
+
+.list-cell:filled:selected {
+    -fx-background-color: #ebf5fb;
+    -fx-text-fill: #2980b9;
+    -fx-font-weight: bold;
+}
